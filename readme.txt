@@ -3,7 +3,7 @@ Contributors: vektor-inc,kurudrive,naoki0h,una9,rickaddison7634
 Donate link:
 Tags: Google Job Posting, Recruitment, Gutenberg.
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.4.3
 Requires PHP: 7.4
 License: GPLv2 or later
